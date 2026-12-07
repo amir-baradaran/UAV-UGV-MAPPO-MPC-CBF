@@ -1,17 +1,14 @@
 # UAV–UGV Cooperative Multi-Agent System | MAPPO–MPC–CBF
 
-### Intelligent Hierarchical Command-and-Control for Cooperative UAV–UGV Missions with Learning-Based Coordination and MPC-Driven Safety-Critical 6-DOF Flight Control
+## Project Preview
 
-\<p align="center">
-&#x20; \<a href="[https://colab.research.google.com/github/amir-baradaran/UAV-UGV-MAPPO-MPC-CBF/blob/main/Stage8_Integrated_Mission_Clean.ipynb](https://colab.research.google.com/github/amir-baradaran/UAV-UGV-MAPPO-MPC-CBF/blob/main/Stage8_Integrated_Mission_Clean.ipynb)">
-&#x20;   \<img src="[https://colab.research.google.com/assets/colab-badge.svg](https://colab.research.google.com/assets/colab-badge.svg)" alt="Open in Google Colab">
-&#x20; \</a>
-&#x20; \<img src="[https://img.shields.io/badge/Python-3.x-blue.svg](https://img.shields.io/badge/Python-3.x-blue.svg)" alt="Python">
-&#x20; \<img src="[https://img.shields.io/badge/Simulation-PyBullet-orange.svg](https://img.shields.io/badge/Simulation-PyBullet-orange.svg)" alt="PyBullet">
-&#x20; \<img src="[https://img.shields.io/badge/Control-MAPPO%20%7C%20MPC%20%7C%20CBF-brightgreen.svg](https://img.shields.io/badge/Control-MAPPO%20%7C%20MPC%20%7C%20CBF-brightgreen.svg)" alt="Control">
-\</p>
-
----
+<p align="center">
+  <img
+    src="./Stage8_Integrated_Mission_Clean/stage9_control_center_disturbance_replay.gif"
+    alt="Stage 9 - UAV–UGV Disturbance-Injection Mission Replay"
+    width="100%"
+  >
+</p>
 
 ## Project Overview
 
