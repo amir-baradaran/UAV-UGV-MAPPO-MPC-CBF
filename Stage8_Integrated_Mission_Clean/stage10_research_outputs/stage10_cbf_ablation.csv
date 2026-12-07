@@ -1,0 +1,5 @@
+scenario,configuration,minimum_psi1,minimum_one_step_separation_m,maximum_reference_speed_m_s,filter_adjustment_norm,cbf_residual
+HEAD_ON_COLLISION_COURSE,Unfiltered reference-velocity proposal - no CBF,0.0,3.7,1.5,0.0,
+HEAD_ON_COLLISION_COURSE,Velocity proposal + CBF,0.0,3.7,1.5,0.0,0.0
+NEAR_HARD_SEPARATION,Unfiltered reference-velocity proposal - no CBF,-5.5,2.3,1.0,0.0,
+NEAR_HARD_SEPARATION,Velocity proposal + CBF,0.0,2.41,0.45,0.7778174593052023,0.0

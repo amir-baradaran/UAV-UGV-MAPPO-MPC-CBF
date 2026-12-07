@@ -1,0 +1,18 @@
+metric,nominal_stage8,disturbed_stage9,absolute_change,relative_change_percent,interpretation
+simulation_duration_s,168.20000000000002,168.20000000000002,0.0,0.0,Total simulated mission duration.
+minimum_uav_separation_m,2.820209561111628,3.0014965668905194,0.18128700577889134,6.428139535398013,Minimum observed center-to-center UAV separation.
+total_uav_distance_m,278.8611378110368,278.77571208829784,-0.0854257227389894,-0.030633785478160095,Combined traveled distance of all three UAVs.
+ugv_distance_m,118.5,118.5,0.0,0.0,Total UGV traveled distance.
+mean_actual_speed_m_s,0.5525678290369682,0.5523745803182472,-0.00019324871872106186,-0.034972850130971525,Mean UAV ground-speed magnitude.
+maximum_actual_speed_m_s,1.6971730568597307,1.6954159640025788,-0.0017570928571519762,-0.10353056513889719,Maximum UAV ground-speed magnitude.
+actual_speed_over_reference_cap_percent,0.31689443454149335,0.29708853238265004,-0.019805902158843314,-6.249999999999994,Percentage of samples exceeding the reference-speed cap.
+rms_acceleration_m_s2,0.7331609625978172,0.7341010778983419,0.0009401153005247354,0.1282276810256802,RMS physical UAV acceleration.
+rms_jerk_m_s3,2.1475683982274973,2.1528180972093596,0.0052496989818622275,0.2444485114511409,RMS time derivative of acceleration.
+maximum_acceleration_m_s2,3.379947201587055,3.13383457024231,-0.24611263134474504,-7.281552541092441,Peak physical UAV acceleration.
+minimum_altitude_m,0.375,0.375,0.0,0.0,Minimum observed UAV altitude.
+maximum_altitude_m,7.025015426371138,7.028719106314864,0.0037036799437260015,0.05272130691447015,Maximum observed UAV altitude.
+mpc_success_rate_percent,100.0,100.0,0.0,0.0,Percentage of successful MPC solves.
+mpc_failed_count,0.0,0.0,0.0,,Number of unsuccessful MPC solves.
+cbf_interventions,0.0,0.0,0.0,,Number of velocity-level CBF interventions.
+hocbf_interventions,0.0,0.0,0.0,,Number of acceleration-level HOCBF interventions.
+max_motor_allocation_residual,9.009491861186069e-15,9.009491861186069e-15,0.0,,Maximum motor allocation residual.

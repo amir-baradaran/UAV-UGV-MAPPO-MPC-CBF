@@ -1,0 +1,5 @@
+scenario,configuration,minimum_psi1,minimum_hocbf_margin,minimum_predicted_radial_separation_m,safety_mode,acceleration_adjustment_norm,max_hocbf_violation,acceleration_bound_violation
+NORMAL_HOCBF_COLLISION_AVOIDANCE,Unfiltered acceleration proposal - no HOCBF,34.0,8.64,4.902,UNFILTERED,0.0,,
+NORMAL_HOCBF_COLLISION_AVOIDANCE,Acceleration proposal + HOCBF safety filter,34.0,8.64,4.902,HOCBF_NORMAL,0.0,0.0,0.0
+NEAR_CLEARANCE_HOCBF_RESPONSE,Unfiltered acceleration proposal - no HOCBF,0.5,-11.86,2.402,UNFILTERED,0.0,,
+NEAR_CLEARANCE_HOCBF_RESPONSE,Acceleration proposal + HOCBF safety filter,0.5,-1.3322676295501878e-14,2.42572,HOCBF_NORMAL,3.3545145699489773,1.3322676295501878e-14,0.0

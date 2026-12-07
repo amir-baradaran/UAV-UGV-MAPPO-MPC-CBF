@@ -1,0 +1,321 @@
+{
+  "stage": 10,
+  "title": "Research Evaluation",
+  "nominal_baseline": {
+    "experiment": "Nominal Full Architecture",
+    "mission_success": true,
+    "final_phase": "COMPLETE",
+    "simulation_duration_s": 168.20000000000002,
+    "episode_return": 176.93749485116132,
+    "minimum_uav_separation_m": 2.820209561111628,
+    "hard_separation_violations": 0,
+    "hocbf_initial_set_violations": 0,
+    "minimum_hocbf_psi1": 5.317815815139043,
+    "mpc_success_rate_percent": 100.0,
+    "mpc_failed_count": 0,
+    "cbf_interventions": 0,
+    "hocbf_interventions": 0,
+    "max_motor_allocation_residual": 9.009491861186069e-15,
+    "minimum_altitude_m": 0.375,
+    "maximum_altitude_m": 7.025015426371138,
+    "maximum_actual_speed_m_s": 1.6971730568597307,
+    "mean_actual_speed_m_s": 0.5525678290369682,
+    "actual_speed_over_reference_cap_percent": 0.31689443454149335,
+    "rms_acceleration_m_s2": 0.7331609625978172,
+    "rms_jerk_m_s3": 2.1475683982274973,
+    "maximum_acceleration_m_s2": 3.379947201587055,
+    "total_uav_distance_m": 278.8611378110368,
+    "ugv_distance_m": 118.5,
+    "uav_1_distance_m": 67.14592991504304,
+    "uav_2_distance_m": 117.18294888160393,
+    "uav_3_distance_m": 94.53225901438985,
+    "phase_sequence": "PATROL_YELLOW -> DISPATCH_YELLOW -> INSPECT_YELLOW -> RETURN_YELLOW -> PATROL_RED -> DISPATCH_RED -> INSPECT_RED -> COMPLETE",
+    "launch_sequence": "GROUND_STANDBY -> TAKEOFF -> PATROL",
+    "wall_time_s": 406.39138650894165
+  },
+  "disturbance_experiment": {
+    "experiment": "Full Architecture with Wind Disturbances",
+    "mission_success": true,
+    "final_phase": "COMPLETE",
+    "simulation_duration_s": 168.20000000000002,
+    "episode_return": 176.97539722093347,
+    "minimum_uav_separation_m": 3.0014965668905194,
+    "hard_separation_violations": 0,
+    "hocbf_initial_set_violations": 0,
+    "minimum_hocbf_psi1": 7.3637388370195005,
+    "mpc_success_rate_percent": 100.0,
+    "mpc_failed_count": 0,
+    "cbf_interventions": 0,
+    "hocbf_interventions": 0,
+    "max_motor_allocation_residual": 9.009491861186069e-15,
+    "minimum_altitude_m": 0.375,
+    "maximum_altitude_m": 7.028719106314864,
+    "maximum_actual_speed_m_s": 1.6954159640025788,
+    "mean_actual_speed_m_s": 0.5523745803182472,
+    "actual_speed_over_reference_cap_percent": 0.29708853238265004,
+    "rms_acceleration_m_s2": 0.7341010778983419,
+    "rms_jerk_m_s3": 2.1528180972093596,
+    "maximum_acceleration_m_s2": 3.13383457024231,
+    "total_uav_distance_m": 278.77571208829784,
+    "ugv_distance_m": 118.5,
+    "uav_1_distance_m": 66.90031032201838,
+    "uav_2_distance_m": 117.18604437821078,
+    "uav_3_distance_m": 94.6893573880687,
+    "phase_sequence": "PATROL_YELLOW -> DISPATCH_YELLOW -> INSPECT_YELLOW -> RETURN_YELLOW -> PATROL_RED -> DISPATCH_RED -> INSPECT_RED -> COMPLETE",
+    "launch_sequence": "GROUND_STANDBY -> TAKEOFF -> PATROL",
+    "wall_time_s": 283.9056603908539
+  },
+  "nominal_vs_disturbed_comparison": [
+    {
+      "metric": "simulation_duration_s",
+      "nominal_stage8": 168.20000000000002,
+      "disturbed_stage9": 168.20000000000002,
+      "absolute_change": 0.0,
+      "relative_change_percent": 0.0,
+      "interpretation": "Total simulated mission duration."
+    },
+    {
+      "metric": "minimum_uav_separation_m",
+      "nominal_stage8": 2.820209561111628,
+      "disturbed_stage9": 3.0014965668905194,
+      "absolute_change": 0.18128700577889134,
+      "relative_change_percent": 6.428139535398013,
+      "interpretation": "Minimum observed center-to-center UAV separation."
+    },
+    {
+      "metric": "total_uav_distance_m",
+      "nominal_stage8": 278.8611378110368,
+      "disturbed_stage9": 278.77571208829784,
+      "absolute_change": -0.0854257227389894,
+      "relative_change_percent": -0.030633785478160095,
+      "interpretation": "Combined traveled distance of all three UAVs."
+    },
+    {
+      "metric": "ugv_distance_m",
+      "nominal_stage8": 118.5,
+      "disturbed_stage9": 118.5,
+      "absolute_change": 0.0,
+      "relative_change_percent": 0.0,
+      "interpretation": "Total UGV traveled distance."
+    },
+    {
+      "metric": "mean_actual_speed_m_s",
+      "nominal_stage8": 0.5525678290369682,
+      "disturbed_stage9": 0.5523745803182472,
+      "absolute_change": -0.00019324871872106186,
+      "relative_change_percent": -0.034972850130971525,
+      "interpretation": "Mean UAV ground-speed magnitude."
+    },
+    {
+      "metric": "maximum_actual_speed_m_s",
+      "nominal_stage8": 1.6971730568597307,
+      "disturbed_stage9": 1.6954159640025788,
+      "absolute_change": -0.0017570928571519762,
+      "relative_change_percent": -0.10353056513889719,
+      "interpretation": "Maximum UAV ground-speed magnitude."
+    },
+    {
+      "metric": "actual_speed_over_reference_cap_percent",
+      "nominal_stage8": 0.31689443454149335,
+      "disturbed_stage9": 0.29708853238265004,
+      "absolute_change": -0.019805902158843314,
+      "relative_change_percent": -6.249999999999994,
+      "interpretation": "Percentage of samples exceeding the reference-speed cap."
+    },
+    {
+      "metric": "rms_acceleration_m_s2",
+      "nominal_stage8": 0.7331609625978172,
+      "disturbed_stage9": 0.7341010778983419,
+      "absolute_change": 0.0009401153005247354,
+      "relative_change_percent": 0.1282276810256802,
+      "interpretation": "RMS physical UAV acceleration."
+    },
+    {
+      "metric": "rms_jerk_m_s3",
+      "nominal_stage8": 2.1475683982274973,
+      "disturbed_stage9": 2.1528180972093596,
+      "absolute_change": 0.0052496989818622275,
+      "relative_change_percent": 0.2444485114511409,
+      "interpretation": "RMS time derivative of acceleration."
+    },
+    {
+      "metric": "maximum_acceleration_m_s2",
+      "nominal_stage8": 3.379947201587055,
+      "disturbed_stage9": 3.13383457024231,
+      "absolute_change": -0.24611263134474504,
+      "relative_change_percent": -7.281552541092441,
+      "interpretation": "Peak physical UAV acceleration."
+    },
+    {
+      "metric": "minimum_altitude_m",
+      "nominal_stage8": 0.375,
+      "disturbed_stage9": 0.375,
+      "absolute_change": 0.0,
+      "relative_change_percent": 0.0,
+      "interpretation": "Minimum observed UAV altitude."
+    },
+    {
+      "metric": "maximum_altitude_m",
+      "nominal_stage8": 7.025015426371138,
+      "disturbed_stage9": 7.028719106314864,
+      "absolute_change": 0.0037036799437260015,
+      "relative_change_percent": 0.05272130691447015,
+      "interpretation": "Maximum observed UAV altitude."
+    },
+    {
+      "metric": "mpc_success_rate_percent",
+      "nominal_stage8": 100.0,
+      "disturbed_stage9": 100.0,
+      "absolute_change": 0.0,
+      "relative_change_percent": 0.0,
+      "interpretation": "Percentage of successful MPC solves."
+    },
+    {
+      "metric": "mpc_failed_count",
+      "nominal_stage8": 0.0,
+      "disturbed_stage9": 0.0,
+      "absolute_change": 0.0,
+      "relative_change_percent": null,
+      "interpretation": "Number of unsuccessful MPC solves."
+    },
+    {
+      "metric": "cbf_interventions",
+      "nominal_stage8": 0.0,
+      "disturbed_stage9": 0.0,
+      "absolute_change": 0.0,
+      "relative_change_percent": null,
+      "interpretation": "Number of velocity-level CBF interventions."
+    },
+    {
+      "metric": "hocbf_interventions",
+      "nominal_stage8": 0.0,
+      "disturbed_stage9": 0.0,
+      "absolute_change": 0.0,
+      "relative_change_percent": null,
+      "interpretation": "Number of acceleration-level HOCBF interventions."
+    },
+    {
+      "metric": "max_motor_allocation_residual",
+      "nominal_stage8": 9.009491861186069e-15,
+      "disturbed_stage9": 9.009491861186069e-15,
+      "absolute_change": 0.0,
+      "relative_change_percent": null,
+      "interpretation": "Maximum motor allocation residual."
+    }
+  ],
+  "cbf_ablation": [
+    {
+      "scenario": "HEAD_ON_COLLISION_COURSE",
+      "configuration": "Unfiltered reference-velocity proposal - no CBF",
+      "minimum_psi1": 0.0,
+      "minimum_one_step_separation_m": 3.7,
+      "maximum_reference_speed_m_s": 1.5,
+      "filter_adjustment_norm": 0.0,
+      "cbf_residual": null
+    },
+    {
+      "scenario": "HEAD_ON_COLLISION_COURSE",
+      "configuration": "Velocity proposal + CBF",
+      "minimum_psi1": 0.0,
+      "minimum_one_step_separation_m": 3.7,
+      "maximum_reference_speed_m_s": 1.5,
+      "filter_adjustment_norm": 0.0,
+      "cbf_residual": 0.0
+    },
+    {
+      "scenario": "NEAR_HARD_SEPARATION",
+      "configuration": "Unfiltered reference-velocity proposal - no CBF",
+      "minimum_psi1": -5.5,
+      "minimum_one_step_separation_m": 2.3,
+      "maximum_reference_speed_m_s": 1.0,
+      "filter_adjustment_norm": 0.0,
+      "cbf_residual": null
+    },
+    {
+      "scenario": "NEAR_HARD_SEPARATION",
+      "configuration": "Velocity proposal + CBF",
+      "minimum_psi1": 0.0,
+      "minimum_one_step_separation_m": 2.41,
+      "maximum_reference_speed_m_s": 0.45,
+      "filter_adjustment_norm": 0.7778174593052023,
+      "cbf_residual": 0.0
+    }
+  ],
+  "hocbf_ablation": [
+    {
+      "scenario": "NORMAL_HOCBF_COLLISION_AVOIDANCE",
+      "configuration": "Unfiltered acceleration proposal - no HOCBF",
+      "minimum_psi1": 34.0,
+      "minimum_hocbf_margin": 8.64,
+      "minimum_predicted_radial_separation_m": 4.902,
+      "safety_mode": "UNFILTERED",
+      "acceleration_adjustment_norm": 0.0,
+      "max_hocbf_violation": null,
+      "acceleration_bound_violation": null
+    },
+    {
+      "scenario": "NORMAL_HOCBF_COLLISION_AVOIDANCE",
+      "configuration": "Acceleration proposal + HOCBF safety filter",
+      "minimum_psi1": 34.0,
+      "minimum_hocbf_margin": 8.64,
+      "minimum_predicted_radial_separation_m": 4.902,
+      "safety_mode": "HOCBF_NORMAL",
+      "acceleration_adjustment_norm": 0.0,
+      "max_hocbf_violation": 0.0,
+      "acceleration_bound_violation": 0.0
+    },
+    {
+      "scenario": "NEAR_CLEARANCE_HOCBF_RESPONSE",
+      "configuration": "Unfiltered acceleration proposal - no HOCBF",
+      "minimum_psi1": 0.5,
+      "minimum_hocbf_margin": -11.86,
+      "minimum_predicted_radial_separation_m": 2.402,
+      "safety_mode": "UNFILTERED",
+      "acceleration_adjustment_norm": 0.0,
+      "max_hocbf_violation": null,
+      "acceleration_bound_violation": null
+    },
+    {
+      "scenario": "NEAR_CLEARANCE_HOCBF_RESPONSE",
+      "configuration": "Acceleration proposal + HOCBF safety filter",
+      "minimum_psi1": 0.5,
+      "minimum_hocbf_margin": -1.3322676295501878e-14,
+      "minimum_predicted_radial_separation_m": 2.42572,
+      "safety_mode": "HOCBF_NORMAL",
+      "acceleration_adjustment_norm": 3.3545145699489773,
+      "max_hocbf_violation": 1.3322676295501878e-14,
+      "acceleration_bound_violation": 0.0
+    }
+  ],
+  "speed_audit": {
+    "configured_reference_speed_limit_m_s": 1.5,
+    "maximum_observed_actual_speed_m_s": 1.6954159640025788,
+    "actual_speed_over_reference_cap_percent": 0.29708853238265004,
+    "actual_speed_exceeded_reference_cap": true,
+    "interpretation": "The configured speed limit is applied to the filtered reference velocity. Actual physical ground speed is evaluated separately."
+  },
+  "stage9_minimum_psi1": {
+    "value": 7.3637388370195005,
+    "finite": true,
+    "interpretation": "Diagnostic value. A negative psi1 is not automatically interpreted as failure when recovery-capable safety logic is present."
+  },
+  "validation": {
+    "nominal_stage8_mission_completed": true,
+    "disturbed_stage9_mission_completed": true,
+    "stage9_validation_passed": true,
+    "both_wind_disturbances_applied": true,
+    "cbf_filter_ablation_passed": true,
+    "hocbf_filter_ablation_passed": true,
+    "hard_uav_separation_preserved": true,
+    "hocbf_initial_set_preserved": true,
+    "minimum_psi1_is_finite": true,
+    "ugv_road_constraints_preserved": true,
+    "mpc_success_rate_acceptable": true,
+    "motor_allocation_residual_acceptable": true,
+    "all_primary_metrics_finite": true
+  },
+  "validation_passed": true,
+  "statistical_scope": "One nominal Stage-8 episode and one disturbance-injected Stage-9 episode were compared. These descriptive results do not establish multi-seed statistical significance.",
+  "ablation_scope": "CBF and HOCBF ablations are controlled filter-level tests. They are not end-to-end MAPPO mission rollouts with safety filters removed.",
+  "speed_scope": "Actual physical ground speed and filtered reference speed are separate quantities."
+}

@@ -1,0 +1,14 @@
+criterion,passed
+nominal_stage8_mission_completed,True
+disturbed_stage9_mission_completed,True
+stage9_validation_passed,True
+both_wind_disturbances_applied,True
+cbf_filter_ablation_passed,True
+hocbf_filter_ablation_passed,True
+hard_uav_separation_preserved,True
+hocbf_initial_set_preserved,True
+minimum_psi1_is_finite,True
+ugv_road_constraints_preserved,True
+mpc_success_rate_acceptable,True
+motor_allocation_residual_acceptable,True
+all_primary_metrics_finite,True

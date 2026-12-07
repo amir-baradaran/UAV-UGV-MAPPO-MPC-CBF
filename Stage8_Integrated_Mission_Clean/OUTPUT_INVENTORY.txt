@@ -1,0 +1,45 @@
+UAV-UGV-MAPPO-MPC-CBF
+COLAB SIMULATION OUTPUT INVENTORY
+=================================================================
+Notebook: Stage8_Integrated_Mission_Clean.ipynb
+Total files: 34
+Total size: 35.06 MB
+
+SAVED FILES:
+-----------------------------------------------------------------
+stage10_research_outputs/publication_figures/Figure_01_Trajectory_Comparison.pdf | 0.050 MB
+stage10_research_outputs/publication_figures/Figure_01_Trajectory_Comparison.png | 0.262 MB
+stage10_research_outputs/publication_figures/Figure_02_UAV_Separation.pdf | 0.026 MB
+stage10_research_outputs/publication_figures/Figure_02_UAV_Separation.png | 0.147 MB
+stage10_research_outputs/publication_figures/Figure_03_UAV_Speed_Response.pdf | 0.064 MB
+stage10_research_outputs/publication_figures/Figure_03_UAV_Speed_Response.png | 0.922 MB
+stage10_research_outputs/publication_figures/Figure_04_Safety_Filter_Ablation.pdf | 0.025 MB
+stage10_research_outputs/publication_figures/Figure_04_Safety_Filter_Ablation.png | 0.279 MB
+stage10_research_outputs/publication_figures/Figure_05_System_Performance.pdf | 0.024 MB
+stage10_research_outputs/publication_figures/Figure_05_System_Performance.png | 0.171 MB
+stage10_research_outputs/stage10_cbf_ablation.csv | 0.000 MB
+stage10_research_outputs/stage10_hocbf_ablation.csv | 0.001 MB
+stage10_research_outputs/stage10_metric_comparison.csv | 0.002 MB
+stage10_research_outputs/stage10_nominal_vs_disturbed.csv | 0.002 MB
+stage10_research_outputs/stage10_research_summary.json | 0.012 MB
+stage10_research_outputs/stage10_validation_matrix.csv | 0.000 MB
+stage3_motion.gif | 3.958 MB
+stage4_operational_scenario.gif | 12.286 MB
+stage7_mappo_checkpoint.pt | 0.309 MB
+stage8_3d_trajectories.png | 0.429 MB
+stage8_control_center_messages.csv | 0.095 MB
+stage8_control_center_mission_replay.gif | 6.129 MB
+stage8_coordination_results.json | 0.477 MB
+stage8_intelligent_coordination.gif | 0.856 MB
+stage8_intelligent_coordination_checkpoint.pt | 0.311 MB
+stage8_mission_timeline.png | 0.079 MB
+stage8_takeoff_altitude.png | 0.084 MB
+stage8_trajectory.csv | 0.766 MB
+stage8_uav_separation.png | 0.066 MB
+stage8_xy_trajectories.png | 0.155 MB
+stage9_clean_chat_communication_log.csv | 0.067 MB
+stage9_control_center_disturbance_replay.gif | 6.132 MB
+stage9_disturbance_scene_source.gif | 0.874 MB
+stage9_safety_robustness_results.json | 0.003 MB
+
+BACKUP STATUS: COMPLETED

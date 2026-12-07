@@ -1,0 +1,107 @@
+{
+  "stage": 9,
+  "title": "Safety and Robustness Evaluation",
+  "nominal_stage8_validation": true,
+  "disturbance_seed": 2026,
+  "disturbed_mission_result": {
+    "success": true,
+    "final_phase": "COMPLETE",
+    "target_status": {
+      "YELLOW": "CLEARED",
+      "RED": "CONFIRMED"
+    },
+    "steps": 1682,
+    "simulated_time_s": 168.20000000000002,
+    "minimum_uav_separation_m": 3.0014965668905194,
+    "minimum_hocbf_psi1": 7.3637388370195005,
+    "hard_separation_violations": 0,
+    "hocbf_initial_set_violations": 0,
+    "ugv_road_violations": 0,
+    "mpc_success_rate": 1.0,
+    "max_motor_allocation_residual": 9.009491861186069e-15,
+    "altitude_min_m": 0.375,
+    "altitude_max_m": 7.028719106314864
+  },
+  "cbf_tests": {
+    "HEAD_ON_COLLISION_COURSE": {
+      "passed": true,
+      "minimum_predicted_separation_m": 3.7,
+      "minimum_psi1": 0.0,
+      "maximum_reference_speed_m_s": 1.5,
+      "reference_adjustment_norm": 0.0
+    },
+    "NEAR_HARD_SEPARATION": {
+      "passed": true,
+      "minimum_predicted_separation_m": 2.41,
+      "minimum_psi1": 0.0,
+      "maximum_reference_speed_m_s": 0.45,
+      "reference_adjustment_norm": 0.7778174593052023
+    }
+  },
+  "hocbf_tests": {
+    "NORMAL_HOCBF_COLLISION_AVOIDANCE": {
+      "passed": true,
+      "safety_mode": "HOCBF_NORMAL",
+      "minimum_psi1": 34.0,
+      "minimum_predicted_radial_separation_m": 4.902,
+      "maximum_acceleration_bound_violation": 0.0,
+      "max_hocbf_violation": 0.0
+    },
+    "NEAR_CLEARANCE_HOCBF_RESPONSE": {
+      "passed": true,
+      "safety_mode": "HOCBF_NORMAL",
+      "minimum_psi1": 0.5,
+      "minimum_predicted_radial_separation_m": 2.42572,
+      "maximum_acceleration_bound_violation": 0.0,
+      "max_hocbf_violation": 1.3322676295501878e-14
+    }
+  },
+  "disturbance_log": {
+    "YELLOW_PATROL_GUST_UAV1": {
+      "phase": "PATROL_YELLOW",
+      "uav": "UAV_1",
+      "steps": 13,
+      "first_time_s": 12.700000000000001,
+      "last_time_s": 13.9,
+      "accumulated_delta_v_xy": [
+        0.3900000000000001,
+        0.156
+      ],
+      "acceleration_xy": [
+        0.3,
+        0.12
+      ]
+    },
+    "RED_PATROL_GUST_UAV3": {
+      "phase": "PATROL_RED",
+      "uav": "UAV_3",
+      "steps": 12,
+      "first_time_s": 113.9,
+      "last_time_s": 115.0,
+      "accumulated_delta_v_xy": [
+        -0.3600000000000001,
+        0.144
+      ],
+      "acceleration_xy": [
+        -0.3,
+        0.12
+      ]
+    }
+  },
+  "maximum_actual_uav_speed_m_s": 1.6954159640025788,
+  "validation": {
+    "cbf_collision_avoidance_tests": true,
+    "both_wind_disturbances_applied": true,
+    "mission_completed_under_disturbance": true,
+    "mission_event_order_preserved": true,
+    "simultaneous_dispatch_preserved": true,
+    "hard_uav_separation_preserved": true,
+    "hocbf_initial_set_preserved": true,
+    "ugv_road_constraints_preserved": true,
+    "mpc_success_rate_at_least_95_percent": true,
+    "motor_allocation_residual_acceptable": true,
+    "altitude_envelope_preserved": true,
+    "all_physical_states_finite": true
+  },
+  "validation_passed": true
+}
